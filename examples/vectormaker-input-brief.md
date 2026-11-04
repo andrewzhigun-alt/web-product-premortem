@@ -2,7 +2,9 @@
 
 - **Domain:** `vector-maker.com`
 - **Audit Date:** 2026-11-02
-- **Audit Horizons:** Day 14 (Launch Stability) · Day 90 (Search Indexing & Monetization) · Day 180 (Algorithmic & Scale Defense)
+- **Audit Horizons:** Month 1 (Launch & Core Survival) · Month 3 (SEO Ingestion & Revenue Funnel) · Month 6 (Algorithmic Scale & Hardware Safety)
+- **Audit Hub:** https://andrewzhigun.com/uk/projects/vector-maker-premortem
+- **Block R0 Engineering Report:** https://andrewzhigun.com/uk/projects/vector-maker-block-r0
 - **Primary Business Model:** B2C/Prosumer Micro-SaaS & Free-to-Paid Web Tool (Zero-Subscription, Pay-As-You-Make)
 
 ---

@@ -5,14 +5,14 @@
 - **Primary Acquisition:** [e.g., Organic pSEO / Paid Meta Ads / Reddit Viral]
 - **Primary Monetization:** [e.g., Paddle Billing v2 Credits / Stripe Subscription]
 - **Architecture:** [e.g., Next.js Static Export + Client-Side WASM]
-- **Evaluation Horizons:** Day 14 (Launch & Memory Stability) · Day 90 (Search Indexing & Monetization) · Day 180 (Core Updates & Scale Defense)
+- **Evaluation Horizons:** Month 1 (Launch & Core Survival) · Month 3 (SEO Ingestion & Revenue Funnel) · Month 6 (Algorithmic Scale & Hardware Safety)
 - **Audit Status:** [CRITICAL / CONDITIONALLY VIABLE / LAUNCH-READY]
 
 ---
 
 ## 1. Audit Context & Prospective Hindsight Framing
 
-> *"It is 90 to 180 days after launch. [Project Name] has completely failed. Traffic collapsed, users bypassed the paywall, cloud costs exploded, or the platform was penalized. Why did this happen?"*
+> *"It is 3 to 6 months (Month 3 – Month 6) after launch. [Project Name] has completely failed. Traffic collapsed, users bypassed the paywall, cloud costs exploded, or the platform was penalized. Why did this happen?"*
 
 ---
 
@@ -32,12 +32,12 @@
 
 ### Elephant 1: [Strategic Blind Spot Name]
 - **The Uncomfortable Reality:** [What fundamental flaw is being ignored?]
-- **The 90–180 Day Danger:** [How does this kill growth or unit economics?]
+- **The Month 3–6 Danger:** [How does this kill growth or unit economics?]
 - **Required Strategic Pivot:** [Hard decision required today]
 
 ### Elephant 2: [Loophole or Business Flaw]
 - **The Uncomfortable Reality:** [What user behavior breaks the commercial model?]
-- **The 90–180 Day Danger:** [Why traffic won't translate to profit]
+- **The Month 3–6 Danger:** [Why traffic won't translate to profit]
 - **Required Strategic Pivot:** [Hard decision required today]
 
 ---

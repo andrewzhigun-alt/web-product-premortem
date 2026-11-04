@@ -5,14 +5,16 @@
 - **Primary Acquisition:** Organic Programmatic SEO (US Craft / Vinyl / Laser / Embroidery)
 - **Primary Monetization:** Paddle Billing v2 (Zero-Subscription, Pay-As-You-Make Credits)
 - **Architecture:** Next.js Static Export (`output: 'export'`) on Cloudflare Pages + In-Browser WASM ($0.00 Server Compute)
-- **Evaluation Horizons:** Day 14 (Launch & Memory Stability) · Day 90 (Search Indexing & Monetization) · Day 180 (Core Updates & Scale Defense)
+- **Evaluation Horizons:** Month 1 (Launch & Core Survival) · Month 3 (SEO Ingestion & Revenue Funnel) · Month 6 (Algorithmic Scale & Hardware Safety)
 - **Audit Status:** **CONDITIONALLY VIABLE (2 Launch-Blocking Tigers Identified)**
+- **Audit Hub:** [VectorMaker Pre-Mortem Audit Hub](https://andrewzhigun.com/uk/projects/vector-maker-premortem)
+- **Block R0 Engineering Report:** [VectorMaker Block R0 Mitigation Log](https://andrewzhigun.com/uk/projects/vector-maker-block-r0)
 
 ---
 
 ## 1. Audit Context & Prospective Hindsight Framing
 
-> *"It is 90 to 180 days after launch. VectorMaker has failed: organic traffic from the US craft niche stalled in Google's indexing sandbox, viral traffic from Reddit and craft forums caused massive browser crashes on mobile devices without generating revenue, and serial Etsy sellers extracted thousands of commercial cut files without paying a single dollar. Why did this happen?"*
+> *"It is 3 to 6 months (Month 3 – Month 6) after launch. VectorMaker has failed: organic traffic from the US craft niche stalled in Google's indexing sandbox, viral traffic from Reddit and craft forums caused massive browser crashes on mobile devices without generating revenue, and serial Etsy sellers extracted thousands of commercial cut files without paying a single dollar. Why did this happen?"*
 
 By working backward from this prospective failure scenario, this audit separates real, evidenced engineering threats (**Tigers**) from unfounded anxieties (**Paper Tigers**) and surfaces critical monetization truths (**Elephants**).
 
@@ -34,12 +36,12 @@ By working backward from this prospective failure scenario, this audit separates
 
 ### Elephant 1: The "Free Hobbyist" Trap vs. Commercial Conversion
 * **The Uncomfortable Reality:** Crafting niches (Cricut, Silhouette) have notoriously low conversion rates ($<1.5\%$) for digital utilities because hobbyists expect free tools and actively search for workarounds.
-* **The 90-Day Danger:** VectorMaker may accumulate 10,000 monthly visits from search queries like *"free image to svg for cricut"*, but achieve near-zero sales of the $6.99 / $19.99 packs because the free daily tier satisfies 90% of casual hobbyists.
+* **The Month 3 Danger:** VectorMaker may accumulate 10,000 monthly visits from search queries like *"free image to svg for cricut"*, but achieve near-zero sales of the $6.99 / $19.99 packs because the free daily tier satisfies 90% of casual hobbyists.
 * **Required Strategic Pivot:** Anchor the marketing and SEO positioning around **Commercial Makers & Micro-Businesses (Etsy sellers, sign shops, custom apparel decorators)**. Emphasize physical machine labor savings: *"Stop wasting 30 minutes hand-weeding torn vinyl or breaking embroidery needles."* Position the $6.99 Maker Pack as a business expense that pays for itself on the first ruined sheet of Oracal 651.
 
 ### Elephant 2: Zero-Server Infrastructure Limits Paywall Enforcement
 * **The Uncomfortable Reality:** The $0.00 compute architecture (Cloudflare Pages + WASM) is a double-edged sword. Without a stateful backend database or mandatory user authentication, 100% airtight paywall protection is mathematically impossible.
-* **The 180-Day Danger:** If edge verification (Cloudflare Workers) is delayed, serial Etsy vector sellers will exploit the tool as a free automated backend, draining organic bandwidth without contributing to Paddle revenue.
+* **The Month 6 Danger:** If edge verification (Cloudflare Workers) is delayed, serial Etsy vector sellers will exploit the tool as a free automated backend, draining organic bandwidth without contributing to Paddle revenue.
 * **Required Strategic Pivot:** Accept client-side leakage for casual hobbyists as top-of-funnel discovery, but enforce strict Cloudflare Workers KV gating for batch processing, high-density Tatami embroidery exports, and DXF exports.
 
 ---

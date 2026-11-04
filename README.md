@@ -13,10 +13,16 @@ Unlike generic corporate pre-mortems that produce vague meeting notes ("improve 
 ## Framework Overview: Tigers, Paper Tigers & Elephants
 
 The auditor operates under a prospective hindsight prompt:
-> *"It is 90 to 180 days after launch. The product has failed. Traffic flatlined, ad spend burned without conversion, mobile browsers crashed, or the billing platform froze payouts. Why did this happen?"*
+> *"It is 3 to 6 months (Month 3 – Month 6) after launch. The product has failed. Traffic flatlined, ad spend burned without conversion, mobile browsers crashed, or the billing platform froze payouts. Why did this happen?"*
 
-All surfaced risks are strictly triaged into three categories:
+All surfaced risks are strictly triaged across three product failure horizons and three threat categories:
 
+### 3 Product Failure Horizons
+- **Month 1 (Launch & Core Survival):** Client device memory load, complete prevention of mobile Safari OOM crashes, rock-solid stability of $0 Compute architecture, and complete elimination of paywall circumvention.
+- **Month 3 (SEO Ingestion & Revenue Funnel):** Google Search indexing without search sandbox stagnation, programmatic page deduplication, intent-to-conversion funnel optimization, and DOM vector contour isolation against scraping.
+- **Month 6 (Algorithmic Scale & Hardware Safety):** Physical machine safety (DST stitch delta clamping, DXF kerf tolerances), resilient Cloudflare Edge licensing at scale, and defense against chargebacks or search algorithmic penalties.
+
+### Triage Classification
 1. **🐅 Tigers (Real Evidenced Threats):** Vulnerabilities backed by concrete technical or market proof. Classified as `LAUNCH-BLOCKING` (must fix before traffic opens), `FAST-FOLLOW` (fix in 14–30 days), or `TRACK` (monitor metrics).
 2. **🐘 Elephants in the Room:** Uncomfortable strategic truths regarding audience willingness to pay, loophole exploitation, or foundational business flaws that founders avoid discussing.
 3. **🐅📄 Paper Tigers:** High-anxiety, low-probability worries (e.g., premature multi-region GPU auto-scaling, complex auth at 0 MRR) that the team is **explicitly prohibited** from spending engineering time on.
@@ -90,6 +96,10 @@ Explore the `examples/` directory to see a complete, verified execution on a pro
 - **Input Brief:** 100% client-side WASM architecture, Paddle v2 MoR, programmatic SEO.
 - **Pre-Mortem Audit Report:** Identified two LAUNCH-BLOCKING tigers: iPhone 12MP photos bypassing 4096px downscale guards to crash mobile Safari, and localStorage quota leakage.
 - **Engineering Mitigation Log:** Production TypeScript code implementing dual-clamp downscaling (`imageSafeguard.ts`), DOM Canvas path isolation (`Path2D`), and Cloudflare Edge KV licensing (`verify-export.ts`).
+
+### Canonical Live Case Studies & Engineering Reports
+- **Audit Hub:** [VectorMaker Pre-Mortem Audit Case Study](https://andrewzhigun.com/uk/projects/vector-maker-premortem)
+- **Engineering Report (Block R0):** [VectorMaker Block R0 Mitigation Log](https://andrewzhigun.com/uk/projects/vector-maker-block-r0)
 
 ---
 

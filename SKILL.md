@@ -25,7 +25,7 @@ metadata:
 
 ## Overview
 
-A pre-mortem is a prospective hindsight stress-test: imagine the web product launched 90–180 days ago and failed — traffic stalled, ad spend burned without ROI, users bypassed the paywall, or the platform got penalized. Work backward from that failure to surface concrete, fixable vulnerabilities today.
+A pre-mortem is a prospective hindsight stress-test: imagine the web product launched 3 to 6 months (Month 3 – Month 6) ago and failed — traffic stalled, ad spend burned without ROI, users bypassed the paywall, or the platform got penalized. Work backward from that failure to surface concrete, fixable vulnerabilities today.
 
 This skill separates real, evidenced threats (**Tigers**) from unfounded anxieties (**Paper Tigers**) and exposes uncomfortable business or technical truths (**Elephants**).
 
@@ -37,16 +37,20 @@ This skill separates real, evidenced threats (**Tigers**) from unfounded anxieti
 
 Evaluate every digital product across three distinct operational milestones:
 
-1. **Day 14 (Technical, Funnel & Checkout Failure):**
-   - Broken indexing/tracking tags, high bounce rates on mobile devices, client-side crashes (WASM/Canvas OOM), or payment gateway (Stripe/Paddle) verification blocks.
-   - Free tier abuse (users bypassing limits via Incognito/localStorage clearing).
-2. **Day 90 (Traffic Stagnation & Zero-Conversion Trap):**
-   - **Organic/SEO:** Pages stuck in `Crawled – currently not indexed` or keyword cannibalization.
-   - **Paid/Social Traffic:** Customer Acquisition Cost (CAC) exceeds Customer Lifetime Value (LTV); visitors use the free tool and leave with 0% conversion to paid tiers.
-3. **Day 180 (Algorithmic Penalties, Cost Spikes & Platform Bans):**
-   - Search engine Core Update / Thin Content penalties on programmatic pages.
-   - Uncapped cloud/API compute bills triggered by viral non-paying traffic or bots.
-   - Trademark/DMCA takedowns or ad account suspensions.
+1. **Month 1 (Launch & Core Survival):**
+   - Memory load on client devices and total prevention of mobile Safari OOM crashes (навантаження пам'яті клієнтських пристроїв, відсутність OOM-крашів Safari).
+   - Rock-solid stability of $0 Compute serverless architecture ($0.00 compute floor / стабільність нульової вартості серверів).
+   - Complete elimination of paywall circumvention (ліквідація обходу пейволу через Incognito/localStorage resets).
+   - Prevention of payment gateway (Stripe/Paddle) onboarding blocks.
+2. **Month 3 (SEO Ingestion & Revenue Funnel):**
+   - Google Search indexing and crawl health without search sandbox stagnation (індексація Google Search без потрапляння в пісочницю Sandbox).
+   - Landing page deduplication and programmatic SEO quality enforcement (дедуплікація сторінок).
+   - Intent-to-conversion funnel optimization, avoiding the zero-conversion trap (CAC vs. LTV).
+   - Vector contour isolation against unauthorized DOM scraping or screenshot leaks (захист векторних контурів від копіювання з DOM).
+3. **Month 6 (Algorithmic Scale & Hardware Safety):**
+   - Physical manufacturing machine safety: hardware stitch delta clamping for DST, kerf tolerances for DXF (апаратна безпека верстатів: клампування стібків DST, допуски DXF).
+   - Cloudflare Edge licensing resilience at scale and chargeback / refund defense (стабільність ліцензій у хмарі та захист від чарджбеків).
+   - Long-term resilience against search engine Core Updates, thin content penalties, or trademark takedowns.
 
 ---
 

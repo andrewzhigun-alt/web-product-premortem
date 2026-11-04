@@ -2,6 +2,8 @@
 
 - **Project:** `vector-maker.com`
 - **Audit Reference:** `examples/vectormaker-premortem-report.md`
+- **Audit Hub:** https://andrewzhigun.com/uk/projects/vector-maker-premortem
+- **Block R0 Engineering Report:** https://andrewzhigun.com/uk/projects/vector-maker-block-r0
 - **Resolution Date:** 2026-11-04
 - **Focus:** Closing Launch-Blocking Tigers (T-01, T-02), DOM Scraping (T-05), and Machine Failures
 
