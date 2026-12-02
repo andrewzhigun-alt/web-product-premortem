@@ -103,6 +103,18 @@ Explore the `examples/` directory to see a complete, verified execution on a pro
 
 ---
 
+## Web Product Growth Skills Suite
+
+| Skill | Focus | Status |
+| :--- | :--- | :--- |
+| **web-product-premortem** | Pre-launch risk audit across SEO, UX, paywall, performance & billing | **Current** |
+| [multilocale-pseo-architect](https://github.com/andrewzhigun-alt/multilocale-pseo-architect) | Multi-locale pSEO, 301 anti-cannibalization, `hreflang` & zero-orphan crawl | Live |
+| `rich-snippets-jsonld-scaler` | Scaling localized `Product` JSON-LD with EUR/USD offers & cluster reviews | Planned |
+| `local-market-competitor-benchmark` | Country-level competitor & keyword cluster research before locale launch | Planned |
+| `utility-saas-cro-auditor` | Above-the-fold dropzone UX, pricing alignment & conversion optimization | Planned |
+
+---
+
 ## License
 
 This project is licensed under the MIT License.
